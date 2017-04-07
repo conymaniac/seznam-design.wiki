@@ -4,11 +4,11 @@ Každý textový styl z Typografické škály má jasně definované vlastnosti.
 
 Každý styl má svoje jméno a jeho případná změna se děje globálně. 
 
-Každý řádek textu sedí svým účařím na [Baseline](grid#baseline) – s výjimkou textového stylu **Chleba**, kde sedí každý druhý řádek.
+Každý řádek textu sedí svým účařím na [Baseline](https://github.com/conymaniac/seznam-design/wiki/grid#baseline) – s výjimkou textového stylu **Chleba**, kde sedí každý druhý řádek.
 
-[Baseline](grid#baseline) je **horizontální část** mřížky tvořená přímkami ve vzdálenosti 8px, kdy číslo osm slouží jako virtuální jednotka určující velikosti prvků a vzdálenosti mezi nimi. Každý vědomý rozměr je jejím násobkem. 
+[Baseline](https://github.com/conymaniac/seznam-design/wiki/grid#baseline) je **horizontální část** mřížky tvořená přímkami ve vzdálenosti 8px, kdy číslo osm slouží jako virtuální jednotka určující velikosti prvků a vzdálenosti mezi nimi. Každý vědomý rozměr je jejím násobkem. 
 
-Posazení elementů na [Baseline](grid#baseline) řeší částečně vlastnosti daných [textových stylů](typography#textové-styly). 
+Posazení elementů na [Baseline](https://github.com/conymaniac/seznam-design/wiki/grid#baseline) řeší částečně vlastnosti daných [textových stylů](typography#textové-styly). 
 
 Případy, které textové styly nevyřeší, řešíme **vlastím odsazením** pomocí paddingu a marginu. I přes to se může stát, že ne vždy bude vše sedět dokonale na zobrazené Baseline. Důležité je, aby byl především dodržen vertikální rytmus elementů, které jsou vedle sebe.
 
@@ -40,4 +40,4 @@ Zdrojový LESS soubor:
 ```
 
 
-![Typografická škála](https://gitlab.kancelar.seznam.cz/webmasters-common/seznam-design/uploads/3bf092913154dcf64dfcb84dcae75955/typography.jpg)
+![Typografická škála](http://demo-grid.dominikmichna.cz/img/typography.jpg)
