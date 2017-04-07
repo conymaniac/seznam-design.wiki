@@ -46,4 +46,4 @@ Dodržování systému zajistí konzistentní vzhled všech částí/stránek sl
 
 Stav: Working Draft  
 Verze: 0.2.4
-Kontakt: [Dominik Michna](mailto:dominik.michna@firma.seznam.cz)
+Kontakt: [Dominik Michna](mailto:dominik.michna@firma.seznam.cz), [Michal Onderko](mailto:michal.onderko@firma.seznam.cz)
