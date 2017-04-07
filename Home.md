@@ -21,8 +21,8 @@ Postupem času se bude Seznam Design dále rozšiřovat.
 
 Aktuální seznam všech principů:
 
-+ [https://github.com/conymaniac/seznam-design/wiki/Grid](Grid systém)
-+ [https://github.com/conymaniac/seznam-design/wiki/Typography](Typografická škála).
++ [Grid systém](https://github.com/conymaniac/seznam-design/wiki/Grid),
++ [Typografická škála](https://github.com/conymaniac/seznam-design/wiki/Typography).
 
 ### V čem to pomůže?
 
