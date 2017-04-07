@@ -10,9 +10,9 @@ Grid systém se skládá ze dvou částí – **Baseline** a **Layout**.
 
 Baseline je **horizontální část** mřížky tvořená přímkami ve vzdálenosti 8px, kdy číslo osm slouží jako virtuální jednotka určující velikosti prvků a vzdálenosti mezi nimi. Každý vědomý rozměr je jejím násobkem.
 
-Posazení elementů na Baseline řeší částečně daná [Typografická škála](typography), kde pouze u textového stylu **Chleba** nesedí každý druhý řádek.  
+Posazení elementů na Baseline řeší částečně daná [Typografická škála](https://github.com/conymaniac/seznam-design/wiki/typography), kde pouze u textového stylu **Chleba** nesedí každý druhý řádek.  
 
-Případy, které [textové styly](typography/#textové-styly) nevyřeší, řešíme **vlastím odsazením** pomocí paddingu a marginu. I přes to se může stát, že ne vždy bude vše sedět dokonale na zobrazené Baseline. Důležité je, aby byl především dodržen vertikální rytmus elementů, které jsou vedle sebe.
+Případy, které [textové styly](https://github.com/conymaniac/seznam-design/wiki/typography/#textové-styly) nevyřeší, řešíme **vlastím odsazením** pomocí paddingu a marginu. I přes to se může stát, že ne vždy bude vše sedět dokonale na zobrazené Baseline. Důležité je, aby byl především dodržen vertikální rytmus elementů, které jsou vedle sebe.
 
 ---  
 
