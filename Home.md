@@ -5,7 +5,7 @@ Seznam Design je sada principů pro navrhování a tvorbu uživatelského rozhra
   
 Seznam Design poskytuje principy, které by měly umožnit **jednodušší spolupráci** mezi Návrháři a Programátory UI, a současně dodává jednoduchý mechanizmus kontroly.
 
-Seznam Design byl navržen na základě dvou přístupů – [Responsive Design](basics#responsive-design) a [Mobile First](basics#mobile-first).
+Seznam Design byl navržen na základě dvou přístupů – [Responsive Design](https://github.com/conymaniac/seznam-design/wiki/Basics#responsive-design) a [Mobile First](https://github.com/conymaniac/seznam-design/wiki/Basics##mobile-first).
 
 Cílem **Responsive Design** je vytvářet stránky tak, aby uživatel měl jednoduchý a příjemný přístup k požadovanému obsahu na jakémkoliv zařízení.
 
@@ -21,22 +21,14 @@ Postupem času se bude Seznam Design dále rozšiřovat.
 
 Aktuální seznam všech principů:
 
-+ [Grid systém](grid),
-+ [Typografická škála](typography).
++ [https://github.com/conymaniac/seznam-design/wiki/Grid](Grid systém)
++ [https://github.com/conymaniac/seznam-design/wiki/Typography](Typografická škála).
 
 ### V čem to pomůže?
 
 Programátoři UI nebudou nuceni dál detailně studovat návrhy, řešit každý pixel a velikost textu. V podstatě se nejmenší jednotkou stává čtverec o osmi pixelech a je snadno vidět, jestli daná mezera je velikosti dva, nebo čtyři čtverečky.
 
 Dodržování systému zajistí konzistentní vzhled všech částí/stránek služby, jednotné řádkování, mezery atd.
-
-### Příklady
-
-Od Návrhářů by Programátor UI by měl dostat responzivní návrhy, včetně návrhů s mřížkou a okotovaného návrhu (informace o typografii, barvě, odsazení).
-
-+ [Responzivní návrh](examples#responzivn%C3%AD-návrh)
-+ [Responzivní návrh s mřížkou](examples#responzivn%C3%AD-návrh-s-mř%C3%ADžkou)
-+ [Okótovaný návrh](examples#okótovaný-návrh)
 
 ### Verze, update
 
